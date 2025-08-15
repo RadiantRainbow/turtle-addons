@@ -1,0 +1,23 @@
+[[addons]]
+git = "https://github.com/McPewPew/MrPlow.git"
+
+[[addons]]
+zip = "https://github.com/shagu/pfQuest/releases/latest/download/pfQuest-enUS.zip"
+
+[[addons]]
+zip = "https://github.com/shagu/pfQuest-turtle/archive/master.zip"
+
+[[addons]]
+zip = "https://github.com/shagu/pfUI/archive/master.zip"
+
+[[addons]]
+zip = "https://github.com/shagu/ShaguDPS/archive/master.zip"
+
+[[addons]]
+git = "https://github.com/balakethelock/SP_SwingTimer.git"
+
+[[addons]]
+git = "https://github.com/spawnedc/WhatsTraining_Turtle.git"
+
+[[addons]]
+git = "https://github.com/DennisWG/QuickBind.git"
